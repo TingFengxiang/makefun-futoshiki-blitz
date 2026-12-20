@@ -1,0 +1,5 @@
+# Futoshiki Blitz: Fastest Inequality Grid Solver
+
+[![make.fun](https://make.fun/badge/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989.svg)](https://make.fun/bounty/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989) [![rank](https://make.fun/badge/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989/TingFengxiang/makefun-futoshiki-blitz/rank.svg)](https://make.fun/bounty/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989/leaderboard) [![reward](https://make.fun/badge/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989/TingFengxiang/makefun-futoshiki-blitz/reward.svg)](https://make.fun/bounty/u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989)
+
+A fast Futoshiki solver in pure Python (standard library only): inequality-chain bounds plus bitmask MRV backtracking fill each grid so every row and column holds 1..n once and every inequality sign holds. It reads `/input/*.in` and writes `/output/*.out`, or falls back to stdin/stdout.
